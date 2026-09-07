@@ -183,7 +183,7 @@ nav {
     color: var(--sage);
     letter-spacing: 1px;
     margin-bottom: 24px;
-    
+
   }
 
 /* CARDS */
@@ -253,11 +253,6 @@ nav {
 
   }
 
-  .coord {
-
-    display: none;
-
-  }
 
   .navlinks {
 
@@ -313,6 +308,13 @@ nav {
 
     width: 100%;
 
+  }
+
+  .card-container {
+
+    flex-direction: column;
+    gap: 16px;
+    
   }
 
 }
