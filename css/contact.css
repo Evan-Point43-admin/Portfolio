@@ -3,17 +3,13 @@
   position: relative;
   z-index: 1;
   width: 100%;
-  max-width: 1200px;
+  max-width: 1104px;
   margin: 0 auto;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 80px;
   align-items: center;
 
-}
-
-.contact-info {
-  text-align: left;
 }
 
 .contact-info h1 {
@@ -104,40 +100,22 @@
 }
 
 
+.contact-direct {
+  margin-top: 24px;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+.contact-direct a { font-family: var(--font-mono); }
+
 @media (max-width: 768px) {
 
-  .hero {
-
-    height: auto;
-    min-height: 100vh;
-    padding: 120px 24px 80px;
-
-  }
-
   .contact-container {
-
     grid-template-columns: 1fr;
-    gap: 48px;
-
-  }
-
-  .contact-info {
-
-    text-align: center;
-
-  }
-
-  .contact-info .sub {
-
-    margin-left: auto;
-    margin-right: auto;
-
+    gap: 40px;
   }
 
   .contact-container .card {
-
     padding: 24px;
-
   }
 
 }
