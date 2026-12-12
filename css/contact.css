@@ -107,6 +107,30 @@
 }
 .contact-direct a { font-family: var(--font-mono); }
 
+/* Spam trap field: kept off-screen so people never see it */
+.hp-field {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+}
+
+.card button:disabled { opacity: 0.6; cursor: wait; }
+
+.form-status {
+  min-height: 1.2em;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+.form-status.is-error { color: #E58A8A; }
+
+.form-success h2 {
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+.form-success .sub { margin-bottom: 0; }
+
 @media (max-width: 768px) {
 
   .contact-container {
