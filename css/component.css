@@ -255,6 +255,10 @@ a.logo:hover { color: var(--text); }
   font-family: var(--font-mono);
   font-size: 13px;
 }
+.footer-links { align-items: center; }
+.footer-icon { display: inline-flex; color: var(--text-muted); }
+.footer-icon:hover { color: var(--sage); }
+
 .footer-note {
   width: 100%;
   font-size: 12px;
