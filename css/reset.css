@@ -103,6 +103,11 @@ table {
   border-spacing: 0;
 }
 
+/* Anything marked hidden stays hidden, even if a class sets display */
+[hidden] {
+  display: none !important;
+}
+
 /* Focus visibility — keep this for accessibility, don't remove */
 :focus-visible {
   outline: 2px solid var(--sage);
