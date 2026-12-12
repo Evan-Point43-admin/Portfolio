@@ -2,175 +2,110 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Point43</title>
+  <title>Point43 | Software Engineering in Boise, Idaho</title>
+  <meta name="description" content="Point43 is a Boise, Idaho software studio building full-stack web applications with clean architecture, reliable authentication, and interfaces people enjoy using.">
+  <link rel="canonical" href="https://point43.io/">
+  <meta name="theme-color" content="#0D0B0F">
+
+  <!-- Preview card shown when the link is shared (LinkedIn, texts, Slack, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Point43">
+  <meta property="og:title" content="Point43 | Software Engineering in Boise, Idaho">
+  <meta property="og:description" content="Point43 is a Boise, Idaho software studio building full-stack web applications with clean architecture, reliable authentication, and interfaces people enjoy using.">
+  <meta property="og:url" content="https://point43.io/">
+  <meta property="og:image" content="https://point43.io/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
-
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="/css/reset.css">
-
-  <link rel="stylesheet" href="/css/index.css">
-
   <link rel="stylesheet" href="/css/component.css">
-
-  <script src="https://kit.fontawesome.com/7b04416543.js" crossorigin="anonymous"></script>
-
 </head>
-
 <body>
 
-<nav>
+<a class="skip-link" href="#main">Skip to content</a>
 
-  <a href="/index.html">
-
-        <div class="logo">POINT<span>43</span></div>
-
-    </a> 
-
+<header class="site-header">
+  <nav aria-label="Main">
+    <a class="logo" href="/" aria-label="Point43 home">POINT<span>43</span></a>
     <div class="navlinks">
-
       <a href="/html/work.html">work</a>
-
       <a href="/html/about.html">about</a>
-
       <a href="/html/contact.html">contact</a>
-
     </div>
+    <div class="coord" aria-hidden="true">43.61&deg; N</div>
+  </nav>
+</header>
 
-  <div class="coord">43.61&deg; N</div>
+<main id="main">
 
-</nav>
-
-<div class="hero">
-
-    <video class="hero-video" autoplay muted loop playsinline>
-
-      <source src="/assests/Bg-Video.webm" type="video/webm">
-
+  <section class="hero">
+    <video class="hero-video" autoplay muted loop playsinline poster="/assets/hero-poster.jpg" aria-hidden="true">
+      <source src="/assets/Bg-Video.webm" type="video/webm">
+      <source src="/assets/Bg-Video.mp4" type="video/mp4">
     </video>
 
-    <div class="hero-label"></div>
-
-    <div class="eyebrow">
-      
-      SOFTWARE ENGINEER
-    
+    <div class="hero-content">
+      <p class="eyebrow">SOFTWARE ENGINEER</p>
+      <h1>Building software that holds up under pressure.</h1>
+      <p class="sub">Full-stack development with a focus on clean architecture, reliable authentication, and interfaces people actually enjoy using.</p>
+      <div class="cta-row">
+        <a class="btn" href="/html/work.html">view the work</a>
+        <a class="btn btn-ghost" href="/html/contact.html">get in touch</a>
+      </div>
     </div>
+  </section>
 
-    <h1>
-      
-        Building software that holds up under pressure.
-      
-    </h1>
-
-    <p class="sub">
-
-      Full-stack development with a focus on clean architecture, 
-      reliable authentication, and interfaces people actually enjoy using.
-
-    </p>
-
-        <div class="cta-row">
-          <a href="/html/work.html">
-          <button class="btn">
-            
-            view the work
-          
-          </button>
-          </a>
-
-        </div>
-
-</div>
-
-<div class="section">
-
-  <div class="section-label">// SELECTED WORK</div>
-
-  <div class="card-row">
-
-    <a href="#">
-
-      <div class="card">
-
-        <span class="tag">full-stack</span>
-
-        <h3>Carriage Park Association</h3>
-
-        <p>
-
-          Public HOA site plus a secured admin dashboard for board members, role-based authentication, calendars, 
-          and financial docs.
-
-        </p>
-
-        <div class="card-meta">node · postgres · prisma</div>
-
-      </div>
-
+  <section class="section" aria-labelledby="selected-work">
+    <h2 class="section-label" id="selected-work">// SELECTED WORK</h2>
+    <div class="card-grid">
+    <article class="card card-pending">
+      <span class="tag">full-stack</span>
+      <h3>Carriage Park Association</h3>
+      <p>Public HOA site plus a secured admin dashboard for board members, with role-based authentication, calendars, and financial documents.</p>
+      <div class="card-meta">node &middot; postgres &middot; prisma <span class="card-cta card-soon">coming soon</span></div>
+    </article>
+    <a class="card card-link" href="https://github.com/Point43/Portfolio" target="_blank" rel="noopener">
+      <span class="tag">frontend</span>
+      <h3>Point43</h3>
+      <p>This site: my branded portfolio, showcasing my professional, academic, and personal projects.</p>
+      <div class="card-meta">design system &middot; portfolio <span class="card-cta">view code &rarr;</span></div>
     </a>
-    
-    
-    <a href="https://point43.io/index.html">
+    <a class="card card-link" href="https://github.com/Point43/LucianosPizza" target="_blank" rel="noopener">
+      <span class="tag">frontend &middot; ordering system</span>
+      <h3>Luciano's Pizza</h3>
+      <p>Academic group project: a five-week sprint to build a full-stack ordering system for a pizza restaurant.</p>
+      <div class="card-meta">5-week sprint &middot; academic group project <span class="card-cta">view code &rarr;</span></div>
+    </a>
+    </div>
+    <p class="section-more"><a href="/html/work.html">see all projects &rarr;</a></p>
+  </section>
 
-      <div class="card">
+  <section class="section cta-band" aria-labelledby="cta-heading">
+    <h2 id="cta-heading">Have a project in mind?</h2>
+    <p class="sub">I'm open to contract work, collaborations, and new opportunities.</p>
+    <a class="btn" href="/html/contact.html">start a conversation</a>
+  </section>
 
-        <span class="tag">frontend</span>
+</main>
 
-        <h3>Point43</h3>
-
-        <p>
-
-          My branded Portfolio, showcasing my professional, academic, and personal projects.
-
-        </p>
-
-        <div class="card-meta">
-          
-          design system · portfolio
-
-        </div>
-
-      </div>
-
-    </a>  
-
-    <a href="https://github.com/Point43/LucianosPizza">
-
-      <div class="card">
-
-        <span class="tag">frontend · ordering system </span>
-
-        <h3>Luciano's Pizza</h3>
-
-        <p>
-
-          Academic project. 5 week sprint to build a full-stack ordering system for a pizza restaurant.
-
-              
-        </p>
-
-        <div class="card-meta">
-        
-          5-week sprint · academic group project
-
-        </div>
-
-
-      </div>
-
-     </a> 
-
-    
-
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="logo">POINT<span>43</span></div>
+    <div class="footer-links">
+      <a href="mailto:point43.io@outlook.com">point43.io@outlook.com</a>
+      <a href="https://github.com/Point43" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p class="footer-note">&copy; <span id="year">2026</span> Point43 &middot; Boise, Idaho</p>
   </div>
+</footer>
 
-</div>
-
-<script src="#"></script>
+<script src="/js/main.js" defer></script>
 </body>
 </html>

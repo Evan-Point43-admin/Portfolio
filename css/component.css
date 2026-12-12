@@ -1,322 +1,280 @@
+/* --------------------------------------------------------------------------
+   Shared layout and components, used on every page.
+   Colors, fonts and sizes come from the design tokens in reset.css.
+   -------------------------------------------------------------------------- */
+
+/* Skip link: hidden until a keyboard user presses Tab */
+.skip-link {
+  position: absolute;
+  left: 16px;
+  top: -48px;
+  z-index: 10;
+  padding: 8px 14px;
+  background: var(--sage);
+  color: var(--bg);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  border-radius: var(--radius-sm);
+}
+.skip-link:focus { top: 16px; color: var(--bg); }
+
+/* NAV */
+.site-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 3;
+}
+
 nav {
-
-    position: absolute;
-    top: 0;
-    left: 0;
-    right: 0;
-    z-index: 3;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 24px 48px;
-
-  }
-
-  .logo {
-
-    font-family: var(--font-mono);
-    font-weight: 600;
-    font-size: 18px;
-    letter-spacing: 0.5px;
-    color: var(--text);
-
-  }
-
-  .logo span { 
-    
-    color: var(--sage); 
-
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 24px 48px;
 }
 
-  .coord {
+.logo {
+  font-family: var(--font-mono);
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: 0.5px;
+  color: var(--text);
+}
+a.logo:hover { color: var(--text); }
+.logo span { color: var(--sage); }
 
-    font-family: var(--font-mono);
-    font-size: 12px;
-    color: var(--text-muted);
-    letter-spacing: 0.5px;
-
-  }
-
-  .navlinks {
-
-    display: flex;
-    gap: 32px;
-    font-family: var(--font-mono);
-    font-size: 13px;
-
-  }
-
-
-  .navlinks a {
-    
-    color: var(--text-muted); 
-
+.navlinks {
+  display: flex;
+  gap: 32px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+}
+.navlinks a { color: var(--text-muted); padding: 4px 0; }
+.navlinks a:hover { color: var(--sage); }
+.navlinks a[aria-current="page"] {
+  color: var(--text);
+  border-bottom: 1px solid var(--sage);
 }
 
-  .navlinks a:hover {
-    
-    color: var(--sage);
-
+.coord {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--text-muted);
+  letter-spacing: 0.5px;
 }
 
-  .hero {
+/* HERO */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 120px 48px 80px;
+  overflow: hidden;
+  background: var(--bg) url('/assets/hero-poster.jpg') center / cover no-repeat;
+}
+.hero-short { min-height: 70vh; min-height: 70svh; }
+/* Line hero text up with the sections and footer below it */
+.hero-content,
+.hero .about-container {
+  width: 100%;
+  max-width: 1104px;
+  margin: 0 auto;
+}
 
-    position: relative;
-    height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    padding: 0 48px;
-    overflow: hidden;
-    background: var(--bg);
+/* For pages with more text than fits one screen (about, contact) */
+.hero-auto { justify-content: center; }
 
-  }
+.hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.55;
+}
 
-  .hero-video {
+/* Dark overlay over the video so text stays readable */
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(0deg, rgba(13,11,15,1) 0%, rgba(13,11,15,0.35) 45%, rgba(13,11,15,0.55) 100%),
+    linear-gradient(90deg, rgba(13,11,15,0.5) 0%, rgba(13,11,15,0.05) 45%);
+  pointer-events: none;
+}
+/* Pages without a video still get a dark backdrop */
+.hero:not(:has(.hero-video))::after { background: rgba(13,11,15,0.8); }
 
-    position: absolute;
-    inset: 0;
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    opacity: 0.55;
+.hero > *:not(.hero-video) { position: relative; z-index: 1; }
 
-  }
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--sage);
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+}
 
-  .hero::after {
+.hero h1 {
+  font-size: clamp(32px, 5vw, 48px);
+  max-width: 760px;
+  margin-bottom: 16px;
+}
 
-    content: '';
-    position: absolute;
-    inset: 0;
-    background:
-      linear-gradient(0deg, rgba(13,11,15,0.95) 0%, rgba(13,11,15,0.35) 45%, rgba(13,11,15,0.55) 100%),
-      linear-gradient(90deg, rgba(13,11,15,0.5) 0%, rgba(13,11,15,0.05) 45%);
-    pointer-events: none;
+.sub {
+  font-size: 16px;
+  color: var(--text-muted);
+  max-width: 500px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
 
-  }
+.cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 8px;
+}
 
-  .hero-label {
+/* SECTIONS */
+.section {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 56px 48px;
+}
 
-    position: absolute;
-    top: 24px;
-    right: 48px;
-    font-family: var(--font-mono);
-    font-size: 11px;
-    color: var(--text-muted);
-    z-index: 2;
+.section-label {
+  font-family: var(--font-mono);
+  font-weight: 400;
+  font-size: 12px;
+  color: var(--sage);
+  letter-spacing: 1px;
+  margin-bottom: 24px;
+}
 
-  }
+.section-more {
+  margin-top: 24px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+}
 
-  .eyebrow {
-
-    font-family: var(--font-mono);
-    font-size: 13px;
-    color: var(--sage);
-    letter-spacing: 1px;
-    margin-bottom: 16px;
-    z-index: 1;
-
-  }
-
-  .hero h1 {
-
-    font-size: 44px;
-    max-width: 640px;
-    z-index: 1;
-    margin-bottom: 16px;
-
-  }
-
-  .sub {
-
-    font-size: 16px;
-    color: var(--text-muted);
-    max-width: 480px;
-    line-height: 1.6;
-    z-index: 1;
-    margin-bottom: 32px;
-
-  }
-
-  .cta-row {
-
-    display: flex;
-    gap: 24px;
-    z-index: 1;
-
-  }
-
-  .scroll-cue {
-
-    position: absolute;
-    bottom: 32px;
-    left: 48px;
-    z-index: 2;
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    font-family: var(--font-mono);
-    font-size: 11px;
-    letter-spacing: 1px;
-    color: var(--text-muted);
-
-  }
-  .scroll-cue::before {
-
-    content: '';
-    width: 1px;
-    height: 28px;
-    background: var(--text-muted);
-
-  }
-
-  .section {
-
-    padding: 56px 48px;
-
-  }
-
-  .section-label {
-
-    font-family: var(--font-mono);
-    font-size: 12px;
-    color: var(--sage);
-    letter-spacing: 1px;
-    margin-bottom: 24px;
-
-  }
+.cta-band {
+  text-align: center;
+  padding-top: 72px;
+  padding-bottom: 96px;
+}
+.cta-band h2 { font-size: clamp(24px, 3.5vw, 32px); margin-bottom: 12px; }
+.cta-band .sub { margin: 0 auto 28px; }
 
 /* CARDS */
-
-.card-row {
-
-  display: flex;
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 20px;
-
 }
-
-.card-row > a {
-
-  flex: 1;
-  min-width: 0;
-
-}
+.card-grid-2 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
 
 .card {
-
+  display: flex;
+  flex-direction: column;
   height: 100%;
-  transform: translateY(0);
-
+  color: var(--text);
+  transition: transform 0.3s ease-out, border-color 0.3s ease-out;
 }
+.card .tag { align-self: flex-start; margin-bottom: 12px; }
 
-.card:hover {
-
+.card-link:hover,
+.card-link:focus-visible {
+  color: var(--text);
   transform: translateY(-4px);
-  transition: transform 0.4s ease-out;
-
+  border-color: var(--border-strong);
 }
 
 .card h3 {
-
-    font-size: 16px;
-    margin-bottom: 8px;
-
+  font-size: 16px;
+  color: var(--sage);
+  margin-bottom: 8px;
 }
 
 .card p {
-
-    font-size: 14px;
-    color: var(--text-muted);
-    line-height: 1.6;
-    margin-bottom: 16px;
-
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 16px;
+  flex-grow: 1;
 }
 
 .card-meta {
-
-    font-family: var(--font-mono);
-    font-size: 11px;
-    color: var(--text-muted);
-    border-top: 1px solid var(--border);
-    padding-top: 12px;
-
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border);
+  padding-top: 12px;
 }
+.card-cta { color: var(--sage); }
+.card-soon { color: var(--text-muted); font-style: italic; }
 
+/* BUTTONS (extra style; base .btn lives in reset.css) */
+.btn { display: inline-block; }
+.btn:hover { color: var(--cta-text); }
+.btn-ghost {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border-strong);
+}
+.btn-ghost:hover { color: var(--sage); border-color: var(--sage); filter: none; }
+
+/* FOOTER */
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding: 32px 48px;
+}
+.footer-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  font-family: var(--font-mono);
+  font-size: 13px;
+}
+.footer-note {
+  width: 100%;
+  font-size: 12px;
+  color: var(--text-muted);
+}
 
 /* MOBILE */
-
 @media (max-width: 768px) {
+  nav { padding: 20px 24px; }
+  .navlinks { gap: 16px; font-size: 12px; }
+  .coord { display: none; }
 
-  nav {
+  .hero { padding: 104px 24px 64px; }
+  .sub { font-size: 15px; }
 
-    padding: 20px 24px;
-
-  }
-
-
-  .navlinks {
-
-    gap: 16px;
-    font-size: 12px;
-
-  }
-
-  .hero {
-
-    padding: 0 24px;
-
-  }
-
-  .hero-label {
-
-    right: 24px;
-
-  }
-
-  .scroll-cue {
-
-    left: 24px;
-
-  }
-
-  .hero h1 {
-
-    font-size: 36px;
-
-  }
-
-  .sub {
-
-    font-size: 15px;
-
-  }
-
-  .section {
-
-    padding: 48px 24px;
-
-  }
-
-  .card-row {
-
-    flex-direction: column;
-    gap: 16px;
-
-  }
-
-  .card-row > a {
-
-    width: 100%;
-
-  }
-
-  .card-container {
-
-    flex-direction: column;
-    gap: 16px;
-    
-  }
-
+  .section { padding: 48px 24px; }
+  .site-footer { padding: 32px 24px; }
 }
 
-
+@media (max-width: 380px) {
+  .logo { font-size: 16px; }
+  .navlinks { gap: 12px; }
+}

@@ -2,103 +2,99 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Contact - Point43</title>
+  <title>Contact | Point43</title>
+  <meta name="description" content="Get in touch with Point43 about contract software projects, creative ideas, or opportunities.">
+  <link rel="canonical" href="https://point43.io/html/contact.html">
+  <meta name="theme-color" content="#0D0B0F">
+
+  <!-- Preview card shown when the link is shared (LinkedIn, texts, Slack, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Point43">
+  <meta property="og:title" content="Contact | Point43">
+  <meta property="og:description" content="Get in touch with Point43 about contract software projects, creative ideas, or opportunities.">
+  <meta property="og:url" content="https://point43.io/html/contact.html">
+  <meta property="og:image" content="https://point43.io/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
-
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="/css/reset.css">
-
-  <link rel="stylesheet" href="/css/contact.css">
-
   <link rel="stylesheet" href="/css/component.css">
-
-  <script src="https://kit.fontawesome.com/7b04416543.js" crossorigin="anonymous"></script>
-
+  <link rel="stylesheet" href="/css/contact.css">
 </head>
-
 <body>
 
-<nav>
+<a class="skip-link" href="#main">Skip to content</a>
 
-  <a href="/index.html">
-
-        <div class="logo">POINT<span>43</span></div>
-
-    </a> 
-
+<header class="site-header">
+  <nav aria-label="Main">
+    <a class="logo" href="/" aria-label="Point43 home">POINT<span>43</span></a>
     <div class="navlinks">
-
       <a href="/html/work.html">work</a>
-
       <a href="/html/about.html">about</a>
+      <a href="/html/contact.html" aria-current="page">contact</a>
+    </div>
+    <div class="coord" aria-hidden="true">43.61&deg; N</div>
+  </nav>
+</header>
 
-      <a href="/html/contact.html">contact</a>
+<main id="main">
+
+  <section class="hero hero-auto">
+    <video class="hero-video" autoplay muted loop playsinline poster="/assets/hero-poster.jpg" aria-hidden="true">
+      <source src="/assets/Bg-Video.webm" type="video/webm">
+      <source src="/assets/Bg-Video.mp4" type="video/mp4">
+    </video>
+
+    <div class="contact-container">
+
+      <div class="contact-info">
+        <p class="eyebrow">CONTACT</p>
+        <h1>Let's talk</h1>
+        <p class="sub">I'm always open to discussing contract projects, creative ideas, or opportunities to be part of your vision.</p>
+        <p class="contact-direct">
+          Prefer email? Write to<br>
+          <a href="mailto:point43.io@outlook.com">point43.io@outlook.com</a>
+        </p>
+      </div>
+
+      <div class="card">
+        <form action="mailto:point43.io@outlook.com" method="post" enctype="text/plain">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+
+          <button type="submit">Send</button>
+        </form>
+      </div>
 
     </div>
+  </section>
 
-  <div class="coord">43.61&deg; N</div>
+</main>
 
-</nav>
-
-<div class="hero">
-
-  <video class="hero-video" autoplay muted loop playsinline>
-    <source src="/assests/Bg-Video.webm" type="video/webm">
-  </video>
-
-  <div class="hero-label"></div>
-
-  <div class="contact-container">
-
-    <div class="contact-info">
-
-
-      <h1>
-
-        Contact Me
-
-      </h1>
-
-      <p class="sub">
-
-        Feel free to reach out to me via email.
-        I am always open to discussing contracted projects,
-        creative ideas, or opportunities to be part of your visions.
-
-      </p>
-
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="logo">POINT<span>43</span></div>
+    <div class="footer-links">
+      <a href="mailto:point43.io@outlook.com">point43.io@outlook.com</a>
+      <a href="https://github.com/Point43" target="_blank" rel="noopener">GitHub</a>
     </div>
-
-    <div class="card">
-
-      <form action="mailto:point43.io@outlook.com" method="post" enctype="text/plain">
-
-        <label for="name">Name</label>
-        <input type="text" id="name" name="name" required>
-
-        <label for="email">Email</label>
-        <input type="email" id="email" name="email" required>
-
-        <label for="message">Message</label>
-        <textarea id="message" name="message" rows="5" required></textarea>
-
-        <button type="submit">Send</button>
-
-      </form>
-
-    </div>
-
+    <p class="footer-note">&copy; <span id="year">2026</span> Point43 &middot; Boise, Idaho</p>
   </div>
+</footer>
 
-</div>
-
-
-
-<script src="#"></script>
+<script src="/js/main.js" defer></script>
 </body>
 </html>

@@ -1,136 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta charset="UTF-8">
+  <title>About | Point43</title>
+  <meta name="description" content="Point43 is a software development company founded in Boise, Idaho by software engineer Evan Davis.">
+  <link rel="canonical" href="https://point43.io/html/about.html">
+  <meta name="theme-color" content="#0D0B0F">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Preview card shown when the link is shared (LinkedIn, texts, Slack, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Point43">
+  <meta property="og:title" content="About | Point43">
+  <meta property="og:description" content="Point43 is a software development company founded in Boise, Idaho by software engineer Evan Davis.">
+  <meta property="og:url" content="https://point43.io/html/about.html">
+  <meta property="og:image" content="https://point43.io/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
 
-    <title>About - Point43</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 
-    <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
 
-    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="/css/reset.css">
-
-    <link rel="stylesheet" href="/css/about.css">
-
-    <link rel="stylesheet" href="/css/component.css">
-
-    <script src="https://kit.fontawesome.com/7b04416543.js" crossorigin="anonymous"></script>
-
+  <link rel="stylesheet" href="/css/reset.css">
+  <link rel="stylesheet" href="/css/component.css">
+  <link rel="stylesheet" href="/css/about.css">
 </head>
-
 <body>
-    
-    <nav>
 
-  <a href="/index.html">
+<a class="skip-link" href="#main">Skip to content</a>
 
-        <div class="logo">POINT<span>43</span></div>
-
-    </a> 
-
+<header class="site-header">
+  <nav aria-label="Main">
+    <a class="logo" href="/" aria-label="Point43 home">POINT<span>43</span></a>
     <div class="navlinks">
-
       <a href="/html/work.html">work</a>
-
-      <a href="/html/about.html">about</a>
-
+      <a href="/html/about.html" aria-current="page">about</a>
       <a href="/html/contact.html">contact</a>
-
     </div>
+    <div class="coord" aria-hidden="true">43.61&deg; N</div>
+  </nav>
+</header>
 
-  <div class="coord">43.61&deg; N</div>
+<main id="main">
 
-</nav>
-
-<div class="hero">
-
-    <video class="hero-video" autoplay muted loop playsinline>
-
-      <source src="/assests/Bg-Video.webm" type="video/webm">
-
+  <section class="hero hero-auto">
+    <video class="hero-video" autoplay muted loop playsinline poster="/assets/hero-poster.jpg" aria-hidden="true">
+      <source src="/assets/Bg-Video.webm" type="video/webm">
+      <source src="/assets/Bg-Video.mp4" type="video/mp4">
     </video>
-
-    <div class="hero-label"></div>
-
 
     <div class="about-container">
 
-        <div class="point43-info">
+      <div class="about-block">
+        <p class="eyebrow">ABOUT</p>
+        <h1>Point43</h1>
+        <p class="sub">Founded in Boise, Idaho, Point43 is a software development company created by Evan Davis.</p>
+        <p class="sub">Point43 builds scalable, efficient software for businesses and individuals alike.</p>
+      </div>
 
-            <div class="eyebrow">
-
-                ABOUT
-
-            </div>
-
-            <h1>
-
-                Point 43
-
-            </h1>
-
-            <p class="sub">
-
-                Founded in Boise, Idaho, Point 43 is a software development company created by Evan Davis.
-
-            </p>
-
-            <p class="sub">
-
-                Point 43 strives to build scalable, and efficient software solutions for businesses and individuals alike.
-
-            </p>
-
-
-        </div>
-
-        <div class="bio">
-
-            <div class="eyebrow">
-
-                BIO
-
-            </div>
-
-            <h1>
-
-                Evan Davis
-
-            </h1>
-
-            <p class="sub">
-
-                I was born and raised in Boise, Idaho. Attended Colorado Technical University
-                and obtained a Bachelors of Computer Science Majoring in Software Engineering.
-
-
-            </p>
-
-            <p class="sub">
-
-                I have always had a love for technology and computers.
-                I love building PC's as a hobby and mastered the hardware, and thats what drove me to continue my education in Software Engineering.
-
-            </p>
-
-
-        </div>
+      <div class="about-block">
+        <p class="eyebrow">BIO</p>
+        <h2 class="about-name">Evan Davis</h2>
+        <p class="sub">I was born and raised in Boise, Idaho. I attended Colorado Technical University and earned a bachelor's degree in Computer Science with a major in Software Engineering.</p>
+        <p class="sub">I've always loved technology and computers. Building PCs as a hobby taught me the hardware inside and out, and that's what drove me to study software engineering.</p>
+        <a class="btn" href="/html/contact.html">work with me</a>
+      </div>
 
     </div>
+  </section>
 
+</main>
 
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="logo">POINT<span>43</span></div>
+    <div class="footer-links">
+      <a href="mailto:point43.io@outlook.com">point43.io@outlook.com</a>
+      <a href="https://github.com/Point43" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p class="footer-note">&copy; <span id="year">2026</span> Point43 &middot; Boise, Idaho</p>
+  </div>
+</footer>
 
-
-   
-
-</div>
-
-
-
-<script src="#"></script>
+<script src="/js/main.js" defer></script>
 </body>
 </html>
