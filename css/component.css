@@ -75,7 +75,7 @@ a.logo:hover { color: var(--text); }
   justify-content: center;
   padding: 120px 48px 80px;
   overflow: hidden;
-  background: var(--bg) url('/assets/hero-poster.jpg') center / cover no-repeat;
+  background: var(--bg);
 }
 .hero-short { min-height: 70vh; min-height: 70svh; }
 /* Line hero text up with the sections and footer below it */
