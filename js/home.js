@@ -35,7 +35,7 @@ const near=all('[data-p]'),ends=all('[data-e]'),shot=$('shot'),end=$('contact'),
 function draw(){busy=0;const y=scrollY;head.classList.toggle('on',y>40);if(calm){sky(0);scene(1);return}
   mx+=(tx-mx)*.09;sky(y);
   if(y<H*1.2)for(const e of near)e.style.transform=`translate3d(${mx*e.dataset.m}px,${y*e.dataset.p}px,0)`;
-  const a=shot.parentNode.getBoundingClientRect(),q=part(H-a.top,H*.04,H*.75);shot.style.transform=`translate3d(${(1-q)*9}%,${(1-q)*W*.03}px,0) rotateX(${(1-q)*24}deg) rotateZ(${(1-q)*2.5}deg) scale(${mix(.9,1,q)})`;
+  const a=shot.parentNode.getBoundingClientRect(),q=part(H-a.top,H*.04,H*.6);shot.style.transform=q===1?'none':`translate3d(${(1-q)*9}%,${(1-q)*W*.03}px,0) rotateX(${(1-q)*24}deg) rotateZ(${(1-q)*2.5}deg) scale(${mix(.9,1,q)})`;/* flat once in place, so the demo is sharp and easy to click */
   const b=end.getBoundingClientRect();if(b.top<H)for(const e of ends)e.style.transform=`translate3d(0,${Math.max(0,b.bottom-H)*e.dataset.e*1.6}px,0)`;
   if(Math.abs(tx-mx)>.004)ask()}
 function ask(){if(!busy)busy=requestAnimationFrame(draw)}

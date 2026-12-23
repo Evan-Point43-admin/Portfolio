@@ -22,8 +22,9 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/home.css?v=3">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;600&family=Inter:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/home.css?v=4">
+  <link rel="stylesheet" href="/css/salesbook-demo.css?v=1">
 </head>
 <body>
 
@@ -39,9 +40,9 @@
 <section class="serv" id="services"><div class="wrap"><div class="rise"><h2>What we build</h2><p class="lede">Every project is planned around your goals and the people who will use it.</p></div><ul><li class="rise"><h3>Custom software</h3><p>Applications designed around your process, for work that off-the-shelf tools don't fit.</p></li><li class="rise"><h3>Websites</h3><p>Fast, accessible sites that explain what you do and make it easy to get in touch.</p></li><li class="rise"><h3>Web and mobile apps</h3><p>Apps that work on phones, tablets and computers, in the office or out on a job.</p></li><li class="rise"><h3>Customer and sales systems</h3><p>One organized place for customers, quotes, orders and follow-ups.</p></li><li class="rise"><h3>Portals and dashboards</h3><p>Secure areas where staff, members or clients see exactly what they need.</p></li><li class="rise"><h3>Improvements and support</h3><p>Fixes, new features and redesigns for the software and websites you already have.</p></li></ul></div></section>
 
 <section class="sales" id="salesbook"><div class="wrap">
-  <div class="top rise"><h2>Salesbook: manage every window and door sale, from first call to final install.</h2><div><p class="lede">A customer relationship management (CRM) platform designed specifically for window and door companies. Customers, quotes and projects stay connected, so details don't get lost between the sale and the installation.</p><div class="row" style="margin-top:22px"><a class="btn" href="/salesbook-demo/">explore the demo</a></div></div></div>
-  <div class="stage"><img class="shot" id="shot" src="/assets/home/salesbook.webp" width="1728" height="1173" alt="Salesbook overview screen with open quotes, monthly sales, follow-ups due today and projects by stage"></div>
-  <p class="note">Coming soon. Shown with sample data.</p>
+  <div class="top rise"><h2>Salesbook: manage every window and door sale, from first call to final install.</h2><div><p class="lede">A customer relationship management (CRM) platform designed specifically for window and door companies. Customers, quotes and projects stay connected, so details don't get lost between the sale and the installation.</p><p class="lede try">Try it below: open a customer, reschedule a follow-up or mark a quote won.</p></div></div>
+  <div class="stage"><div class="sb" id="shot" role="region" aria-label="Interactive Salesbook demo"></div><noscript><img class="shot" src="/assets/home/salesbook.webp?v=2" width="1920" height="1500" alt="Salesbook pipeline screen with total open quotes, average quote age, overdue follow-ups, and charts of open value by quote stage and age"></noscript></div>
+  <p class="note">Coming soon. This short demo covers six of Salesbook's screens.</p>
   <div class="facts"><div class="rise"><h3>Customers</h3><p>Keep contact details and job history in a single record.</p></div><div class="rise"><h3>Quotes</h3><p>Track open quotes, see what has sold and follow up on time.</p></div><div class="rise"><h3>Projects</h3><p>See what stage every job has reached and what's being installed next.</p></div></div>
 </div></section>
 
@@ -92,6 +93,7 @@
 </main>
 <footer><div class="wrap"><a class="logo" href="#top">POINT<b>43</b></a><div class="links"><a href="#services">services</a><a href="#salesbook">work</a><a href="#about">about</a><a href="#contact">contact</a><a href="mailto:evand@point43.io">evand@point43.io</a></div><span>&copy; <span id="year">2026</span> Point43, Boise, Idaho</span></div></footer>
 
-<script src="/js/home.js?v=2" defer></script>
+<script src="/js/salesbook-demo.js?v=1" defer></script>
+<script src="/js/home.js?v=3" defer></script>
 </body>
 </html>
