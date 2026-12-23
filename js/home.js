@@ -44,3 +44,18 @@ size();scene(calm?1:0);draw();
 if(!calm&&'IntersectionObserver'in window){const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.remove('wait');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});all('.rise').forEach((e,i)=>{if(e.getBoundingClientRect().top>H){const k=[...e.parentNode.children].indexOf(e);if(e.matches('li,.facts>*'))e.style.transitionDelay=k*90+'ms';e.classList.add('wait');io.observe(e)}})}
 }
 document.getElementById('year').textContent=new Date().getFullYear();
+
+// Contact form: sends to Formspree in the background and thanks the visitor here.
+// Without JavaScript the form still posts normally.
+{
+const form=document.getElementById('contact-form'),status=form.querySelector('.status'),button=form.querySelector('button'),sent=document.querySelector('.sent');
+form.addEventListener('submit',async event=>{
+  event.preventDefault();button.disabled=true;button.textContent='sending...';status.textContent='';status.classList.remove('bad');
+  try{
+    const reply=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}});
+    if(!reply.ok)throw new Error('Request failed');
+    form.reset();form.hidden=true;sent.hidden=false;sent.focus();
+  }catch(error){status.classList.add('bad');status.textContent='Sorry, that didn\'t send. Please try again or email evand@point43.io.'}
+  button.disabled=false;button.textContent='send message';
+});
+}
