@@ -4,18 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Point43 | Software Engineering in Boise, Idaho</title>
-  <meta name="description" content="Point43 is a Boise, Idaho software studio building full-stack web applications with clean architecture, reliable authentication, and interfaces people enjoy using.">
+  <title>Point43 | Custom Software in Boise, Idaho</title>
+  <meta name="description" content="Point43 is a software company in Boise, Idaho. We design and develop websites, applications and business systems for organizations in any industry.">
   <link rel="canonical" href="https://point43.io/">
   <meta name="theme-color" content="#0D0B0F">
 
   <!-- Preview card shown when the link is shared (LinkedIn, texts, Slack, etc.) -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Point43">
-  <meta property="og:title" content="Point43 | Software Engineering in Boise, Idaho">
-  <meta property="og:description" content="Point43 is a Boise, Idaho software studio building full-stack web applications with clean architecture, reliable authentication, and interfaces people enjoy using.">
+  <meta property="og:title" content="Point43 | Custom Software in Boise, Idaho">
+  <meta property="og:description" content="Point43 is a software company in Boise, Idaho. We design and develop websites, applications and business systems for organizations in any industry.">
   <meta property="og:url" content="https://point43.io/">
-  <meta property="og:image" content="https://point43.io/assets/og-image.jpg">
+  <meta property="og:image" content="https://point43.io/assets/home/share.jpg">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -23,95 +23,75 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="/css/reset.css?v=5">
-  <link rel="stylesheet" href="/css/component.css?v=5">
+  <link rel="stylesheet" href="/css/home.css?v=3">
 </head>
 <body>
 
-<a class="skip-link" href="#main">Skip to content</a>
+<a class="skip-link" href="#top">Skip to content</a>
+<canvas id="sky" aria-hidden="true"></canvas>
+<header><div class="wrap"><a class="logo" href="#top">POINT<b>43</b></a><nav aria-label="Main"><a href="#services">services</a><a href="#salesbook">work</a><a class="opt" href="#how">process</a><a class="opt" href="#about">about</a><a href="#contact">contact</a></nav></div></header>
+<main id="top">
+<section class="hero">
+  <div class="ridge far" data-p=".34" data-m="-8"></div><div class="mist" data-p=".26" data-m="-12"></div><div class="ridge mid" data-p=".16" data-m="-18"></div><div class="ridge near" data-p="0" data-m="-30"></div>
+  <div class="wrap"><h1>Custom software at any scale.</h1><p class="lede">Point43 is a software company in Boise, Idaho. We design and develop websites, applications and business systems for organizations in any industry.</p><div class="row"><a class="btn" href="#contact">start a project</a><a class="btn ghost" href="#salesbook">explore our work</a></div></div>
+</section>
 
-<header class="site-header">
-  <nav aria-label="Main">
-    <a class="logo" href="/" aria-label="Point43 home">POINT<span>43</span></a>
-    <div class="navlinks">
-      <a href="/html/work.html">work</a>
-      <a href="/html/about.html">about</a>
-      <a href="/html/contact.html">contact</a>
-    </div>
-    <div class="coord" aria-hidden="true">43.61&deg; N</div>
-  </nav>
-</header>
+<section class="serv" id="services"><div class="wrap"><div class="rise"><h2>What we build</h2><p class="lede">Every project is planned around your goals and the people who will use it.</p></div><ul><li class="rise"><h3>Custom software</h3><p>Applications designed around your process, for work that off-the-shelf tools don't fit.</p></li><li class="rise"><h3>Websites</h3><p>Fast, accessible sites that explain what you do and make it easy to get in touch.</p></li><li class="rise"><h3>Web and mobile apps</h3><p>Apps that work on phones, tablets and computers, in the office or out on a job.</p></li><li class="rise"><h3>Customer and sales systems</h3><p>One organized place for customers, quotes, orders and follow-ups.</p></li><li class="rise"><h3>Portals and dashboards</h3><p>Secure areas where staff, members or clients see exactly what they need.</p></li><li class="rise"><h3>Improvements and support</h3><p>Fixes, new features and redesigns for the software and websites you already have.</p></li></ul></div></section>
 
-<main id="main">
+<section class="sales" id="salesbook"><div class="wrap">
+  <div class="top rise"><h2>Salesbook: manage every window and door sale, from first call to final install.</h2><div><p class="lede">A customer relationship management (CRM) platform designed specifically for window and door companies. Customers, quotes and projects stay connected, so details don't get lost between the sale and the installation.</p><div class="row" style="margin-top:22px"><a class="btn" href="/salesbook-demo/">explore the demo</a></div></div></div>
+  <div class="stage"><img class="shot" id="shot" src="/assets/home/salesbook.webp" width="1728" height="1173" alt="Salesbook overview screen with open quotes, monthly sales, follow-ups due today and projects by stage"></div>
+  <p class="note">Coming soon. Shown with sample data.</p>
+  <div class="facts"><div class="rise"><h3>Customers</h3><p>Keep contact details and job history in a single record.</p></div><div class="rise"><h3>Quotes</h3><p>Track open quotes, see what has sold and follow up on time.</p></div><div class="rise"><h3>Projects</h3><p>See what stage every job has reached and what's being installed next.</p></div></div>
+</div></section>
 
-  <section class="hero">
-    <video class="hero-video" autoplay muted loop playsinline poster="/assets/hero-poster.jpg" aria-hidden="true">
-      <source src="/assets/Bg-Video.webm" type="video/webm">
-      <source src="/assets/Bg-Video.mp4" type="video/mp4">
-    </video>
+<section class="play" id="punchbook" aria-label="How Punchbook works"><div class="pin"><div class="wrap">
+  <div><h2>Punchbook: job sites made easy.</h2><p class="lede long">An app that helps contractors document, track and finish the punch list, the last items left on a project.</p>
+  <ol class="steps" id="steps"><i></i>
+    <li><button type="button"><strong>Capture</strong><span>Photograph each issue as you walk the job site.</span></button></li>
+    <li><button type="button"><strong>Describe</strong><span>Say what's wrong. Punchbook turns your words into a clear, structured item.</span></button></li>
+    <li><button type="button"><strong>Organize</strong><span>Every item is filed with its photo, room and status.</span></button></li>
+    <li><button type="button"><strong>Complete</strong><span>Add an after photo and mark the work complete.</span></button></li></ol><button type="button" id="pp">pause</button></div>
+  <div class="phone" role="img" aria-label="Illustration of Punchbook: a photo of a fogged window becomes an item on a punch list and is marked done"><div class="scr" aria-hidden="true">
+    <div class="bar"><b>Alder Lane Remodel</b><small id="sub">Item #4</small></div>
+    <div class="list"><div class="cnt"><div>Open<b id="co">3</b></div><div>Done<b id="cd">6</b></div></div><div class="room">Kitchen</div><div class="rows"><div class="it" id="slot"><div class="th"></div><p>Lower sash is fogged<small>#4 · Kitchen</small></p><span class="st" id="st">Open</span></div><div class="it"><div class="th" style="background-position:0%"></div><p>Outlet cover missing<small>#1 · Kitchen</small></p><span class="st">Open</span></div></div><div class="room">Primary bath</div><div class="rows"><div class="it"><div class="th" style="background-position:50%"></div><p>Cracked tile by tub<small>#2 · Bath</small></p><span class="st">Open</span></div><div class="it"><div class="th" style="background-position:100%"></div><p>Gap in baseboard<small>#3 · Bath</small></p><span class="st">Open</span></div></div></div>
+    <div id="pic"><img src="/assets/home/clear.webp" alt=""><img src="/assets/home/fogged.webp" alt="" id="fog"></div>
+    <div class="cam" id="cam"><div class="shut" id="shut"></div></div>
+    <div class="chk" id="chk"><div><em></em><span><small>Title</small><b>Lower sash is fogged</b></span></div><div><em></em><span><small>Details</small><b>Seal looks failed</b></span></div><div><em></em><span><small>Room</small><b>Kitchen</b></span></div></div>
+    <div class="say" id="say"><small>Listening</small><p id="words"></p></div>
+    <div class="toast" id="toast">Marked done, after photo added</div><div id="flash"></div>
+  </div></div>
+</div></div></section>
+<section class="after"><div class="wrap rise"><p>Punchbook is in beta, and the free plan is available now. It works on site without a signal. The demonstration above uses sample data.</p><a class="btn" href="https://punchbook.io/">visit punchbook.io</a></div></section>
 
-    <div class="hero-content">
-      <p class="eyebrow">SOFTWARE ENGINEER</p>
-      <h1>Building software that holds up under pressure.</h1>
-      <p class="sub">Full-stack development with a focus on clean architecture, reliable authentication, and interfaces people actually enjoy using.</p>
-      <div class="cta-row">
-        <a class="btn" href="/html/work.html">view the work</a>
-        <a class="btn btn-ghost" href="/html/contact.html">get in touch</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" aria-labelledby="selected-work">
-    <h2 class="section-label" id="selected-work">// SELECTED WORK</h2>
-    <div class="card-grid card-grid-2">
-    <a class="card card-link" href="/salesbook-demo/">
-      <span class="tag">full-stack &middot; crm</span>
-      <h3>Salesbook CRM</h3>
-      <p>A CRM built for window and door sales teams: keep customers in one place, track quotes, and follow each project from first plans to final install.</p>
-      <div class="card-meta">supabase &middot; web app <span class="card-cta">view demo &rarr;</span></div>
-    </a>
-    <a class="card card-link" href="https://punchbook.io/" target="_blank" rel="noopener">
-      <span class="tag">full-stack &middot; mobile web app</span>
-      <h3>Punchbook</h3>
-      <p>A punch list app for contractors: walk the job, talk, and snap photos, and each problem becomes an item you can track until it's fixed.</p>
-      <div class="card-meta">supabase &middot; works offline &middot; beta <span class="card-cta">visit site &rarr;</span></div>
-    </a>
-    <article class="card card-pending">
-      <span class="tag">full-stack</span>
-      <h3>Carriage Park Association</h3>
-      <p>Public HOA site plus a secured admin dashboard for board members, with role-based authentication, calendars, and financial documents.</p>
-      <div class="card-meta">node &middot; postgres &middot; prisma <span class="card-cta card-soon">coming soon</span></div>
-    </article>
-    <a class="card card-link" href="https://github.com/Point43/Portfolio" target="_blank" rel="noopener">
-      <span class="tag">frontend</span>
-      <h3>Point43</h3>
-      <p>This site: my branded portfolio, showcasing my professional, academic, and personal projects.</p>
-      <div class="card-meta">design system &middot; portfolio <span class="card-cta">view code &rarr;</span></div>
-    </a>
-    </div>
-    <p class="section-more"><a href="/html/work.html">see all projects &rarr;</a></p>
-  </section>
-
-  <section class="section cta-band" aria-labelledby="cta-heading">
-    <h2 id="cta-heading">Have a project in mind?</h2>
-    <p class="sub">I'm open to contract work, collaborations, and new opportunities.</p>
-    <a class="btn" href="/html/contact.html">start a conversation</a>
-  </section>
-
+<section class="hub" id="community-hub"><div class="wrap">
+  <div class="top rise"><h2>Community Hub: one portal for residents and the board.</h2><div><p class="lede">Homeowners association (HOA) software that keeps a neighborhood informed and its board organized. The first portal is being built for the Carriage Park Association.</p><p class="note">Coming soon.</p></div></div>
+  <div class="facts two"><div class="rise"><h3>For residents</h3><p>Pool and maintenance schedules, newsletters, community guidelines and HOA documents, all open to view without an account.</p></div><div class="rise"><h3>For the board</h3><p>A secure dashboard for managing meetings, records and member accounts, with permissions set by role.</p></div></div>
+</div></section>
+<section class="how" id="how"><div class="wrap"><h2 class="rise">Our process</h2><ol>
+<li class="rise"><h3>Discover</h3><p>We learn how your organization works, then agree on goals, scope and priorities.</p></li>
+<li class="rise"><h3>Design and build</h3><p>We work in short stages and share progress, so you can give feedback early.</p></li>
+<li class="rise"><h3>Test</h3><p>We test with the people who will use the software before it launches.</p></li>
+<li class="rise"><h3>Support</h3><p>Ongoing support is available after launch, based on what your project needs.</p></li></ol></div></section>
+<section class="about" id="about"><div class="wrap"><h2 class="rise">About Point43</h2><div class="rise"><p>Point43 is a software development company founded in Boise, Idaho, by Evan Davis. We build scalable, efficient software for businesses and individuals alike.</p><p>Evan was born and raised in Boise and holds a bachelor's degree in computer science, with a major in software engineering, from Colorado Technical University. Building computers as a hobby taught him the hardware inside and out, and led him to software.</p></div></div></section>
+<section class="end" id="contact"><div class="wrap">
+  <div><h2>Let's talk about your project.</h2><p class="lede">Tell us what you're working on, and we'll help you plan the next step.</p></div>
+  <div class="panel">
+    <form id="contact-form" action="https://formspree.io/f/mvkrkdvy" method="POST">
+      <label for="name">Name</label><input type="text" id="name" name="name" autocomplete="name" required>
+      <label for="email">Email</label><input type="email" id="email" name="email" autocomplete="email" required>
+      <label for="message">What can we help with?</label><textarea id="message" name="message" rows="5" required></textarea>
+      <!-- Spam trap: hidden from people, bots fill it in and Formspree discards those -->
+      <input type="text" name="_gotcha" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="_subject" value="New message from point43.io">
+      <button type="submit" class="btn">send message</button><p class="status" role="status" aria-live="polite"></p>
+    </form>
+    <div class="sent" hidden tabindex="-1"><h3>Thank you for reaching out.</h3><p>Your message was sent. We'll reply as soon as we can.</p></div>
+  </div></div>
+  <div class="ridge far" data-e=".16"></div><div class="mist" data-e=".12"></div><div class="ridge mid" data-e=".08"></div><div class="ridge near" data-e="0"></div></section>
 </main>
+<footer><div class="wrap"><a class="logo" href="#top">POINT<b>43</b></a><div class="links"><a href="#services">services</a><a href="#salesbook">work</a><a href="#about">about</a><a href="#contact">contact</a><a href="mailto:evand@point43.io">evand@point43.io</a></div><span>&copy; <span id="year">2026</span> Point43, Boise, Idaho</span></div></footer>
 
-<footer class="site-footer">
-  <div class="footer-inner">
-    <div class="logo">POINT<span>43</span></div>
-    <div class="footer-links">
-      <a href="mailto:evand@point43.io">evand@point43.io</a>
-      <a class="footer-icon" href="https://github.com/Point43" target="_blank" rel="noopener" aria-label="Point43 on GitHub"><svg viewBox="0 0 16 16" width="22" height="22" aria-hidden="true" focusable="false"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
-    </div>
-    <p class="footer-note">&copy; <span id="year">2026</span> Point43 &middot; Boise, Idaho</p>
-  </div>
-</footer>
-
-<script src="/js/main.js?v=5" defer></script>
+<script src="/js/home.js?v=2" defer></script>
 </body>
 </html>
