@@ -1,0 +1,16 @@
+/* Product pages such as /salesbook/. Loaded after home.css, which supplies the shared look. */
+.intro{position:relative;overflow:hidden;padding-block:clamp(120px,14vw,180px) clamp(170px,23vw,340px);background:linear-gradient(transparent 20%,rgba(38,38,54,.6) 65%,rgba(74,66,82,.6) 90%)}
+.intro .wrap{position:relative;z-index:1}
+.intro h1{font-size:clamp(34px,5vw,60px)}
+.intro .lede,.intro .note{color:#d2ccd6}
+.intro .far{height:32vw;bottom:0}.intro .mid{height:20.3vw;bottom:-5vw}.intro .near{height:20.3vw;bottom:-9vw}
+@media(max-width:700px){.intro .far{height:190px}.intro .mid{height:110px;bottom:-14px}.intro .near{height:90px;bottom:-22px}}
+.features{background:#131118;padding-block:clamp(70px,9vw,120px)}
+.demo{background:linear-gradient(#131118,#101b30 20%,#101b30 80%,var(--bg));padding-block:clamp(70px,9vw,120px)}
+.questions{padding-block:clamp(60px,8vw,110px)}
+.questions dl{display:grid;grid-template-columns:1fr 1fr;gap:0 clamp(28px,6vw,90px);margin:clamp(32px,4vw,54px) 0 0}
+.questions dl>div{border-top:1px solid rgba(255,255,255,.22);padding:22px 0 34px}
+.questions dt{font:500 18px/1.3 var(--mono);color:var(--sage)}
+.questions dd{margin:10px 0 0;color:var(--soft)}
+.questions dd a{color:var(--ink)}
+@media(max-width:800px){.questions dl{grid-template-columns:1fr}}
